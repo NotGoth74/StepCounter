@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Step Counter</string>
+    <string name="steps_today">pasos hoy</string>
+    <string name="reset_count">Reiniciar conteo</string>
+    <string name="waiting_sensor">Esperando datos del sensor…</string>
+</resources>
